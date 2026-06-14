@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Priti Sukhwani — Developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Fira+Code:wght@300;400&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="portfoliostyle.css"/>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- NAV -->
+<nav>
+  <a href="#hero" class="nav-logo">Priti <em>S.</em></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about" onclick="closeMenu()">About</a></li>
+    <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+    <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
+    <li><a href="#education" onclick="closeMenu()">Education</a></li>
+    <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-deco deco-circle1"></div>
+  <div class="hero-deco deco-circle2"></div>
+  <div class="hero-deco deco-dots">
+    <div class="deco-dot"></div><div class="deco-dot"></div><div class="deco-dot"></div><div class="deco-dot"></div>
+    <div class="deco-dot"></div><div class="deco-dot"></div><div class="deco-dot"></div><div class="deco-dot"></div>
+    <div class="deco-dot"></div><div class="deco-dot"></div><div class="deco-dot"></div><div class="deco-dot"></div>
+    <div class="deco-dot"></div><div class="deco-dot"></div><div class="deco-dot"></div><div class="deco-dot"></div>
+  </div>
+
+  <div class="hero-left">
+    <div class="hero-tag"><span class="tag-icon">✦</span> Open to Internships</div>
+    <div class="hero-greeting">Hello, I'm —</div>
+    <h1 class="hero-name">
+      <strong>Priti</strong>
+      <em>Sukhwani</em>
+    </h1>
+    <p class="hero-role">
+      Aspiring Full Stack Developer crafting responsive web experiences with clean code. Currently mastering the MERN stack &amp; exploring AI-powered applications.
+    </p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn btn-filled">View my work →</a>
+      <a href="#contact" class="btn btn-outline">Say hello ✉</a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-card">
+      <div class="card-avatar">PS</div>
+      <div class="card-name">Priti Sukhwani</div>
+      <div class="card-title">full_stack_dev.mern</div>
+      <div class="card-chips">
+        <span class="chip">HTML/CSS</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">React</span>
+        <span class="chip">Node.js</span>
+        <span class="chip">MongoDB</span>
+      </div>
+      <div class="card-status">
+        <div class="status-dot"></div>
+        Available for opportunities
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE DIVIDER -->
+<div class="divider">
+  <div class="marquee-track">
+    HTML5 <span>✦</span> CSS3 <span>✦</span> JavaScript <span>✦</span> React.js <span>✦</span> Node.js <span>✦</span> Express.js <span>✦</span> MongoDB <span>✦</span> REST APIs <span>✦</span> Git &amp; GitHub <span>✦</span> Responsive Design <span>✦</span> MERN Stack <span>✦</span>
+    HTML5 <span>✦</span> CSS3 <span>✦</span> JavaScript <span>✦</span> React.js <span>✦</span> Node.js <span>✦</span> Express.js <span>✦</span> MongoDB <span>✦</span> REST APIs <span>✦</span> Git &amp; GitHub <span>✦</span> Responsive Design <span>✦</span> MERN Stack <span>✦</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-layout">
+    <div class="reveal">
+      <div class="sec-label">// About Me</div>
+      <h2 class="sec-title">Passionate about <strong>building</strong> beautiful things</h2>
+      <div class="about-text">
+        <p>I'm a Computer Engineering student at Gandhinagar University with a genuine love for building things on the web. I started with HTML &amp; CSS and haven't stopped since — diving into JavaScript, then React, and now the full MERN stack.</p>
+        <p>I believe great code is like good design: purposeful, clean, and thoughtful. Every project I build, I aim to make it something I'm genuinely proud of.</p>
+      </div>
+      <ul class="about-list">
+        <li>B.Tech Computer Engineering, Gandhinagar University</li>
+        <li>Currently learning Full Stack (MERN)</li>
+        <li>Interested in AI-powered web applications</li>
+        <li>Based in Ahmedabad, Gujarat 🇮🇳</li>
+      </ul>
+    </div>
+    <div class="reveal">
+      <div class="about-stats-card">
+        <div class="stat-row">
+          <div class="stat-label-text">Projects Built</div>
+          <div class="stat-value">6+</div>
+        </div>
+        <div class="stat-row">
+          <div class="stat-label-text">Technologies Known</div>
+          <div class="stat-value">10+</div>
+        </div>
+        <div class="stat-row">
+          <div class="stat-label-text">Currently Learning</div>
+          <div class="stat-value">MERN</div>
+        </div>
+        <div class="stat-row">
+          <div class="stat-label-text">Open To Work</div>
+          <div class="stat-value stat-value-open">Yes ✓</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="reveal">
+    <div class="sec-label">// Skills</div>
+    <h2 class="sec-title">My <strong>Toolkit</strong></h2>
+    <p class="sec-sub">Technologies I use to design, build and ship.</p>
+  </div>
+  <div class="skills-layout">
+    <div class="skill-box reveal">
+      <div class="skill-box-icon">🌸</div>
+      <div class="skill-box-title">Frontend</div>
+      <div class="skill-pills">
+        <span class="pill pill-terra">HTML5</span>
+        <span class="pill pill-terra">CSS3</span>
+        <span class="pill pill-terra">JavaScript ES6+</span>
+        <span class="pill pill-terra">React.js</span>
+        <span class="pill pill-terra">DOM API</span>
+        <span class="pill pill-terra">Responsive Design</span>
+      </div>
+    </div>
+    <div class="skill-box reveal">
+      <div class="skill-box-icon">🌿</div>
+      <div class="skill-box-title">Backend</div>
+      <div class="skill-pills">
+        <span class="pill pill-sage">Node.js</span>
+        <span class="pill pill-sage">Express.js</span>
+        <span class="pill pill-sage">MongoDB</span>
+        <span class="pill pill-sage">REST APIs</span>
+      </div>
+    </div>
+    <div class="skill-box reveal">
+      <div class="skill-box-icon">🛠️</div>
+      <div class="skill-box-title">Tools</div>
+      <div class="skill-pills">
+        <span class="pill pill-gold">Git</span>
+        <span class="pill pill-gold">GitHub</span>
+        <span class="pill pill-gold">VS Code</span>
+        <span class="pill pill-gold">Postman</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="reveal">
+    <div class="sec-label">// Projects</div>
+    <h2 class="sec-title">Things I've <strong>Built</strong></h2>
+    <p class="sec-sub">6+ projects & many more — showcasing my journey from frontend to full stack.</p>
+  </div>
+  <div class="projects-layout">
+    <div class="proj-card reveal">
+      <div class="proj-banner proj-banner-1">
+        <div class="proj-banner-blob blob-1"></div>
+        🛒
+      </div>
+      <div class="proj-body">
+        <div class="proj-number">01 / Project</div>
+        <h3 class="proj-title">DecodeLabs Webpage</h3>
+        <p class="proj-desc">A fully responsive e-commerce platform with product listings, add-to-cart, and checkout flow. Clean UI across all devices.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">HTML5</span>
+          <span class="proj-tag">CSS3</span>
+          <span class="proj-tag">JavaScript</span>
+          <span class="proj-tag">DOM Manipulation</span>
+        </div>
+        <div class="proj-btns">
+          <a href="https://github.com/priti-12345/DecodeLabs-Webpage" target="_blank" class="btn btn-outline">GitHub ↗</a>
+          <a href="https://stupendous-salamander-db2cbd.netlify.app/" target="_blank" class="btn btn-filled">Live ↗</a>
+        </div>
+      </div>
+    </div>
+    <div class="proj-card reveal">
+      <div class="proj-banner proj-banner-2">
+        <div class="proj-banner-blob blob-2"></div>
+        🎨
+      </div>
+      <div class="proj-body">
+        <div class="proj-number">02 / Project</div>
+        <h3 class="proj-title">Art Gallery</h3>
+        <p class="proj-desc">A visually rich art gallery with smooth browsing, lightbox viewing, and an interactive, fully responsive layout.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">HTML5</span>
+          <span class="proj-tag">CSS3</span>
+          <span class="proj-tag">JavaScript</span>
+          <span class="proj-tag">Gallery Layout</span>
+        </div>
+        <div class="proj-btns">
+          <a href="https://github.com/priti-12345/Art-Gallery" target="_blank" class="btn btn-outline">GitHub ↗</a>
+          <a href="https://coruscating-froyo-3917d3.netlify.app/" target="_blank" class="btn btn-filled">Live ↗</a>
+        </div>
+      </div>
+    </div>
+    <div class="proj-card reveal">
+      <div class="proj-banner proj-banner-3">
+        <div class="proj-banner-blob blob-3"></div>
+        🧮
+      </div>
+      <div class="proj-body">
+        <div class="proj-number">03 / Project</div>
+        <h3 class="proj-title">Simon Game</h3>
+        <p class="proj-desc">A fun and interactive Simon memory game with progressive difficulty, sound effects, and smooth animations built with vanilla JS.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">HTML5</span>
+          <span class="proj-tag">CSS3</span>
+          <span class="proj-tag">JavaScript</span>
+          <span class="proj-tag">DOM Events</span>
+        </div>
+        <div class="proj-btns">
+          <a href="https://github.com/priti-12345/Simon-Game" target="_blank" class="btn btn-outline">GitHub ↗</a>
+          <a href="https://gregarious-biscotti-5202b3.netlify.app/" target="_blank" class="btn btn-filled">Live ↗</a>
+        </div>
+      </div>
+    </div>
+    <div class="proj-card reveal">
+      <div class="proj-banner proj-banner-4">
+        <div class="proj-banner-blob blob-4"></div>
+        🏋️
+      </div>
+      <div class="proj-body">
+        <div class="proj-number">04 / Project</div>
+        <h3 class="proj-title">Gym Fitness Website</h3>
+        <p class="proj-desc">A dynamic fitness website showcasing workout plans, exercises, and health tips — built with an energetic, motivating UI.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">HTML5</span>
+          <span class="proj-tag">CSS3</span>
+          <span class="proj-tag">JavaScript</span>
+          <span class="proj-tag">Responsive</span>
+        </div>
+        <div class="proj-btns">
+          <a href="https://github.com/priti-12345/Gym-Website" target="_blank" class="btn btn-outline">GitHub ↗</a>
+          <a href="https://mellow-alfajores-aef28d.netlify.app/" target="_blank" class="btn btn-filled">Live ↗</a>
+        </div>
+      </div>
+    </div>
+    <div class="proj-card reveal">
+      <div class="proj-banner proj-banner-5">
+        <div class="proj-banner-blob blob-5"></div>
+        🌟
+      </div>
+      <div class="proj-body">
+        <div class="proj-number">05 / Project</div>
+        <h3 class="proj-title">Brand Landing Page</h3>
+        <p class="proj-desc">A modern brand landing page with elegant typography, product showcase, color palette, and smooth animations for a premium feel.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">HTML5</span>
+          <span class="proj-tag">CSS3</span>
+          <span class="proj-tag">JavaScript</span>
+          <span class="proj-tag">UI Design</span>
+        </div>
+        <div class="proj-btns">
+          <a href="https://github.com/priti-12345/Brand-Landing-Page" target="_blank" class="btn btn-outline">GitHub ↗</a>
+          <a href="https://luxury-kangaroo-6fd334.netlify.app/" target="_blank" class="btn btn-filled">Live ↗</a>
+        </div>
+      </div>
+    </div>
+    <div class="proj-card reveal">
+      <div class="proj-banner proj-banner-2">
+        <div class="proj-banner-blob blob-2"></div>
+        💼
+      </div>
+      <div class="proj-body">
+        <div class="proj-number">06 / Project</div>
+        <h3 class="proj-title">Personal Portfolio Website</h3>
+        <p class="proj-desc">A professional portfolio built with mobile-first responsive design, smooth scroll animations and modern CSS techniques.</p>
+        <div class="proj-tags">
+          <span class="proj-tag">HTML5</span>
+          <span class="proj-tag">CSS3</span>
+          <span class="proj-tag">JavaScript</span>
+          <span class="proj-tag">Responsive</span>
+        </div>
+        <div class="proj-btns">
+          <a href="https://github.com/priti-12345/personal-portfolio" target="_blank" class="btn btn-outline">GitHub ↗</a>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="edu-layout">
+    <div>
+      <div class="reveal">
+        <div class="sec-label">// Education</div>
+        <h2 class="sec-title">My <strong>Journey</strong></h2>
+        <p class="sec-sub">Academic background and continuous learning path.</p>
+      </div>
+      <div class="edu-timeline">
+        <div class="edu-item reveal">
+          <div class="edu-icon">🎓</div>
+          <div class="edu-info">
+            <div class="edu-date">2023 — Present</div>
+            <div class="edu-title">B.Tech — Computer Engineering</div>
+            <div class="edu-sub">Gandhinagar University, Gujarat</div>
+          </div>
+        </div>
+        <div class="edu-item reveal">
+          <div class="edu-icon">💻</div>
+          <div class="edu-info">
+            <div class="edu-date">Ongoing</div>
+            <div class="edu-title">Full Stack Development — MERN</div>
+            <div class="edu-sub">Self-learning · Node · Express · React · MongoDB</div>
+          </div>
+        </div>
+        <div class="edu-item reveal">
+          <div class="edu-icon">🤖</div>
+          <div class="edu-info">
+            <div class="edu-date">Exploring</div>
+            <div class="edu-title">AI-Powered Web Applications</div>
+            <div class="edu-sub">Integrating AI into modern software solutions</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="reveal">
+      <div class="interests-card">
+        <div class="interests-title">What I'm Into ✨</div>
+        <div class="interest-item">
+          <span class="interest-icon">🌐</span>
+          <span class="interest-text">Building full-stack web applications</span>
+        </div>
+        <div class="interest-item">
+          <span class="interest-icon">🤖</span>
+          <span class="interest-text">AI-powered web solutions</span>
+        </div>
+        <div class="interest-item">
+          <span class="interest-icon">📱</span>
+          <span class="interest-text">Responsive &amp; accessible design</span>
+        </div>
+        <div class="interest-item">
+          <span class="interest-icon">🔧</span>
+          <span class="interest-text">Clean, efficient code architecture</span>
+        </div>
+        <div class="interest-item">
+          <span class="interest-icon">🚀</span>
+          <span class="interest-text">Open source contributions</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="reveal">
+    <div class="sec-label">// Contact</div>
+    <h2 class="sec-title">Let's <strong>Connect</strong></h2>
+    <p class="sec-sub">Have an opportunity or just want to say hi? I'd love to hear from you.</p>
+  </div>
+  <div class="contact-layout">
+    <div class="contact-form-card reveal">
+      <div class="form-row">
+        <label class="form-label">Your Name</label>
+        <input class="form-input" type="text" placeholder="Jane Smith"/>
+      </div>
+      <div class="form-row">
+        <label class="form-label">Email Address</label>
+        <input class="form-input" type="email" placeholder="jane@example.com"/>
+      </div>
+      <div class="form-row">
+        <label class="form-label">Message</label>
+        <textarea class="form-textarea" placeholder="Hi Priti, I'd love to connect about..."></textarea>
+      </div>
+      <button class="btn btn-filled btn-send">Send Message ✉</button>
+    </div>
+    <div class="contact-info reveal">
+      <div class="contact-item">
+        <div class="c-icon">📧</div>
+        <div>
+          <div class="c-label">Email</div>
+          <div class="c-value"><a href="mailto:sukhwanipriti2005@gmail.com">sukhwanipriti2005@gmail.com</a></div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="c-icon">💼</div>
+        <div>
+          <div class="c-label">LinkedIn</div>
+          <div class="c-value"><a href="https://linkedin.com/in/priti-sukhwani" target="_blank">linkedin.com/in/priti-sukhwani</a></div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="c-icon">📞</div>
+        <div>
+          <div class="c-label">Phone</div>
+          <div class="c-value">+91 90543 45401</div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="c-icon">📍</div>
+        <div>
+          <div class="c-label">Location</div>
+          <div class="c-value">Ahmedabad, Gujarat, India</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span class="logo">Priti S.</span>
+  <span>© 2026 Priti Sukhwani</span>
+  <span>Ahmedabad, Gujarat 🇮🇳</span>
+</footer>
+
+<script src="portfolioscript.js"></script>
+</body>
+</html>
